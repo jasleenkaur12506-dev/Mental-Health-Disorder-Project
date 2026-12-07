@@ -1,104 +1,100 @@
-# Mental Health Disorder Analysis — India
+# 🧠 Mental Health Disorder Analysis – India
 
-An interactive **Streamlit-based data analysis dashboard** designed to explore, visualize, and understand mental-health-related data across India.
+An interactive, Streamlit-based data analysis dashboard designed to explore, visualize and understand mental health disorder patterns across India.
 
-The project provides interactive visualizations and filtering options to examine disorder patterns, age and gender distributions, and state-wise data.
+## 📌 Project Overview
 
-## Features
+Mental health is an important aspect of overall well-being. This project analyzes mental health-related data across different Indian states and explores patterns based on age, gender and geographical distribution.
+
+The dashboard provides interactive visualizations, advanced data analysis and machine learning-based risk assessment.
+
+## ✨ Key Features
 
 - **Home Dashboard:** Overview of the project and dataset.
-- **Disorder Analysis:** Explore different mental-health disorders using interactive charts.
-- **Age & Gender Analysis:** Analyze data across age groups and gender categories.
-- **State-wise Analysis:** Explore the geographical distribution of available mental-health data across Indian states.
-- **Data Explorer:** View dataset records and explore individual columns.
-- **Interactive Visualizations:** Dynamic charts created using Plotly.
-- **Data Filtering:** Filter records by disorder and location.
-- **CSV Download:** Download filtered dataset records for further analysis.
-- **Dataset Summary:** View dataset previews and column information.
+- **Disorder Analysis:** Explore different mental health disorders through interactive visualizations.
+- **Age & Gender Analysis:** Analyze mental health patterns across age groups and genders.
+- **State-wise Analysis:** Explore geographical distribution of mental health data across Indian states.
+- **Advanced Analysis:** Detailed data exploration and interactive analytical visualizations.
+- **ML Risk Assessment:** Machine learning-based risk assessment.
+- **Data Explorer:** Explore dataset records and individual data columns.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| Streamlit | Interactive web application |
-| Pandas | Data processing and manipulation |
-| Plotly | Interactive data visualization |
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Plotly
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
-Mental_Health_Disorder_Analysis/
+Mental-Health-Disorder-Project/
 │
+├── models/
+├── FINAL_DATA.csv
 ├── app.py
-├── cleaned_india_mental_disorder_data.csv
+├── train_model.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── screenshots/
 ```
 
-## Installation and Setup
+## ⚙️ Installation & Setup
 
-### 1. Clone or Download the Project
+### 1. Clone the repository
 
-Download the project files and extract them into a folder.
+```bash
+git clone https://github.com/jasleenkaur12506-dev/Mental-Health-Disorder-Project.git
+```
 
-### 2. Open the Project Folder
+### 2. Open the project folder
 
-Open a terminal or command prompt inside the project directory.
+```bash
+cd Mental-Health-Disorder-Project
+```
 
-### 3. Install Dependencies
-
-Run the following command:
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Streamlit Application
-
-Execute:
+### 4. Run the application
 
 ```bash
 streamlit run app.py
 ```
 
-### 5. Open the Dashboard
+The dashboard will open in your browser.
 
-After running the command, Streamlit will display a local URL in the terminal.
+## 📊 Dataset
 
-Usually:
+The project uses `FINAL_DATA.csv` for data analysis and visualization.
 
-```text
-http://localhost:8501
-```
+The dataset is explored to understand mental health patterns across different demographic and geographical categories.
 
-Open this URL in your web browser to access the dashboard.
+## 📸 Project Screenshots
 
-## Dataset Information
+Screenshots of the dashboard and its analytical features will be added here.
 
-The project uses the supplied CSV dataset:
+## 🎯 Project Objectives
 
-`cleaned_india_mental_disorder_data.csv`
+- Understand mental health disorder patterns.
+- Explore age-wise and gender-wise distributions.
+- Analyze geographical differences across Indian states.
+- Provide interactive data visualizations.
+- Demonstrate machine learning-based risk assessment.
 
-The dataset is used to explore mental-health-related information through filtering, statistical summaries, and interactive visualizations.
+## 👩‍💻 Author
 
-## Project Objectives
+**Jasleen Kaur**
 
-1. To explore mental-health-related data across India.
-2. To analyze disorder patterns using data visualization.
-3. To examine age-wise and gender-wise distributions.
-4. To explore state-wise variations in the available dataset.
-5. To provide an interactive platform for data exploration.
-6. To make dataset insights easier to understand and interpret.
+GitHub: [jasleenkaur12506-dev](https://github.com/jasleenkaur12506-dev)
 
-## Important Disclaimer
+---
 
-This project is developed strictly for **educational and data-analysis purposes**.
-
-It is not a medical diagnostic tool and should not be used as a substitute for professional mental-health assessment or treatment.
-
-Dataset row counts do not necessarily represent unique patients or population prevalence. The findings should be interpreted according to the dataset's coverage, quality, and limitations.
-
-## Author
-
-Developed as an educational project using Python, Streamlit, Pandas, and Plotly.
+⭐ If you find this project interesting, consider giving this repository a star!
